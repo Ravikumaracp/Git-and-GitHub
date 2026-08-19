@@ -1,0 +1,42 @@
+Git
+Git is a version control system. It helps developers track changes to their code over time.
+
+With Git, you can:
+    * Keep track of every change made to your code.
+    * Go back to a previous version if something breaks.
+    * Work on new features without affecting the main project.
+
+Example
+Suppose you're building a website.
+
+Day 1: Create the homepage.
+Day 2: Add a login page.
+Day 3: Introduce a bug.
+
+Using Git, you can easily return to the version from Day 2.
+
+Common Git commands:
+
+git init       # Create a new Git repository
+git status     # Check the status of files
+git add .      # Stage changes
+git commit -m "Add login page"   # Save changes
+git log        # View commit history
+
+----------------------------------------------------------------------------------------------------------
+
+GitHub
+GitHub is a cloud-based platform that hosts Git repositories online.
+
+It lets you:
+
+    * Store your Git repositories in the cloud.
+    * Share your code with others.
+    * Collaborate using pull requests.
+    * Report bugs through issues.
+    * Review code before merging.
+    * Automate testing and deployment.
+
+In Simple Terms
+Git = A tool that keeps track of your code's history.
+GitHub = A website where you store Git repositories and collaborate with others.

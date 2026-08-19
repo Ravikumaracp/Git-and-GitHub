@@ -1,0 +1,53 @@
+git init is used to create a new Git repository in your project folder.
+
+git status is used to check the current status of your Git repository.
+
+git add is used to move your changes into the staging area, so they are ready to be committed.
+
+git log is used to view the commit history of your Git repository.
+
+git reset is used to undo changes that you have staged or committed.
+
+git stash is used to temporarily save your uncommitted changes without committing them.
+
+    -> git stash pop is used to restore the changes that you previously saved using git stash.
+    -> git stash clear is used to delete all the stashed changes from your Git repository.
+
+git remote origin ----URL---
+    git remote → manages remote repositories
+    add → adds a new remote
+    origin → name of the remote
+    GitHub URL → location of your remote repository
+
+git remote -v is used to see the remote repositories connected to your local Git repository.
+
+git branch is used to create, view, and manage branches in Git.
+
+git checkout is a Git command that is mainly used to switch between branches. It can also be used to restore files from a previous commit.
+
+-----------------------------------------------------------------------------------------
+HEAD is a pointer/reference that tells Git where you are currently working.
+-----------------------------------------------------------------------------------------
+
+
+
+git merge is used to combine the changes from one branch into another branch.
+
+git merge is used to combine the changes from one branch into another branch.
+
+
+
+ALL CMD RELATED TO FETCH OR UPDATE THE REPO AS THE UPSTREAM TO MAIN
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+git fetch --all --prune is used to get the latest information from all your remote repositories and clean up references to remote branches that no longer exist.
+
+git reset --hard upstream/main moves the current branch to the upstream/main state and updates the working tree and staging area to match it, discarding conflicting local changes.
+
+    git reset - Moves your current branch's HEAD to the specified commit.
+    upstream/main - The main branch from the remote repository named upstream.
+
+git pull upstream main is used to download the latest changes from the main branch of the upstream remote and integrate them into your current branch.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Remove-Item -Recurse -Force .git is a PowerShell command that deletes the .git folder from your current project.
