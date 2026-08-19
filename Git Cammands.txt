@@ -51,3 +51,5 @@ git pull upstream main is used to download the latest changes from the main bran
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Remove-Item -Recurse -Force .git is a PowerShell command that deletes the .git folder from your current project.
+
+git rebase -i <commit_num> means interactive rebase. It is mainly used to edit, reorder, combine, or remove commits in your Git history.
